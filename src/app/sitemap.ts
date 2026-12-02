@@ -15,12 +15,14 @@ import { notarisArticles } from "@/app/constants/notaris-articles";
 import { podcastArticles } from "@/app/constants/podcast-articles";
 import { ppatArticles } from "@/app/constants/ppat-articles";
 import { taxConsultantArticles } from "@/app/constants/tax-consultant-articles";
+import { softwareHouseArticles } from "@/app/constants/software-house-articles";
 
 const articleSections = [
   { base: "/notaris-michael", articles: notarisArticles },
   { base: "/ppat-michael", articles: ppatArticles },
   { base: "/law-firm-michael", articles: lawFirmArticles },
   { base: "/tax-consultant-michael", articles: taxConsultantArticles },
+  { base: "/software-house-michael", articles: softwareHouseArticles },
   { base: "/law-consulting-michael", articles: lawConsultingArticles },
   { base: "/glory-ministry-church", articles: churchArticles },
   { base: "/kost-gemini-koolkost", articles: kostArticles },

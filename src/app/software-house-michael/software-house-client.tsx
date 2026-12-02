@@ -14,7 +14,9 @@ import { PageHero } from "@/features/home/components/page-hero";
 import { RelatedServices } from "@/shared/components/related-services";
 import { TestimonialCarousel } from "@/shared/components/testimonial-carousel";
 import { PartnerCards } from "@/shared/components/partner-cards";
+import { ArticleCards } from "@/shared/components/article-cards";
 import { googleReviews } from "@/features/home/constants/reviews";
+import { softwareHouseArticles } from "@/app/constants/software-house-articles";
 import {
   softwareHouseHero,
   softwareHouseServices,
@@ -313,6 +315,12 @@ export function SoftwareHouseClientPage() {
           </div>
         </div>
       </section>
+
+      <ArticleCards
+        articles={softwareHouseArticles}
+        basePath="/software-house-michael"
+        title="Artikel Web Agency & Teknologi"
+      />
 
       <RelatedServices currentPath="/software-house-michael" />
     </div>
