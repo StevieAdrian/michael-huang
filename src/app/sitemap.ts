@@ -14,11 +14,13 @@ import { musicArticles } from "@/app/constants/music-articles";
 import { notarisArticles } from "@/app/constants/notaris-articles";
 import { podcastArticles } from "@/app/constants/podcast-articles";
 import { ppatArticles } from "@/app/constants/ppat-articles";
+import { taxConsultantArticles } from "@/app/constants/tax-consultant-articles";
 
 const articleSections = [
   { base: "/notaris-michael", articles: notarisArticles },
   { base: "/ppat-michael", articles: ppatArticles },
   { base: "/law-firm-michael", articles: lawFirmArticles },
+  { base: "/tax-consultant-michael", articles: taxConsultantArticles },
   { base: "/law-consulting-michael", articles: lawConsultingArticles },
   { base: "/glory-ministry-church", articles: churchArticles },
   { base: "/kost-gemini-koolkost", articles: kostArticles },
@@ -104,7 +106,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/mh-clinic`,
-      lastModified: new Date("2026-08-14"),
+      lastModified: new Date("2026-12-02"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/tax-consultant-michael`,
+      lastModified: new Date("2026-12-02"),
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/software-house-michael`,
+      lastModified: new Date("2026-12-02"),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     },

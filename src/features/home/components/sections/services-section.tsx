@@ -9,11 +9,14 @@ export function ServicesSection() {
     <section className="py-12 md:py-16 bg-background relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-10 md:mb-14">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-gold/10 border border-gold/30 text-gold text-xs font-bold uppercase tracking-widest mb-3">
+            One Stop Solution
+          </span>
           <h2 className="text-2xl md:text-4xl font-display font-bold mb-3">
             Ekosistem Kami
           </h2>
           <p className="text-muted-foreground">
-            Pilih unit bisnis di bawah ini untuk mengeksplorasi layanan kami.
+            One Stop Solution untuk kebutuhan hukum, perpajakan, notaris, teknologi, properti, kuliner, hingga gaya hidup — semua terintegrasi dalam satu ekosistem terpercaya.
           </p>
         </div>
 

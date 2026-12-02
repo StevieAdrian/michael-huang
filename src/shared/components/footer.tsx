@@ -32,7 +32,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-muted-foreground mb-4 max-w-sm text-sm">
-              Satu nama, semua solusi. Ekosistem digital premium yang menyatukan layanan hukum, bisnis, hunian, kuliner, ibadah, musik, dan podcast.
+              One Stop Solution — Satu nama, semua solusi. Ekosistem terintegrasi yang menyatukan layanan hukum, konsultan pajak, notaris & PPAT, software house, bisnis, hunian, kuliner, ibadah, musik, dan podcast.
             </p>
           </div>
 

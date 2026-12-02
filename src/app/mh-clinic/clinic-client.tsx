@@ -35,10 +35,10 @@ export function ClinicClientPage() {
         <div className="absolute inset-0 bg-gradient-to-r from-pink-500/5 via-transparent to-gold/5 pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-500 text-xs font-bold uppercase tracking-wider mb-3">
-            <Bell className="w-3.5 h-3.5 animate-bounce" /> Segera Hadir / Opening Soon
+            <Bell className="w-3.5 h-3.5 animate-bounce" /> Coming Soon 2027 • Klinik Kecantikan
           </span>
           <h2 className="text-2xl md:text-3xl font-display font-bold mb-2">
-            Dapatkan Penawaran Eksklusif Early Bird!
+            MH Aesthetic Clinic — Hadir di Tahun 2027
           </h2>
           {/*<p className="text-muted-foreground text-sm md:text-base max-w-2xl mx-auto">
             Daftarkan diri Anda dalam antrean prioritas sekarang dan dapatkan diskon spesial hingga <strong>50%</strong> untuk semua jenis perawatan pada bulan pembukaan.
@@ -51,7 +51,7 @@ export function ClinicClientPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 md:mb-16">
             <h2 className="text-2xl md:text-4xl font-display font-bold mb-3">
-              Keunggulan MH Clinic
+              Keunggulan MH Aesthetic Clinic
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto text-sm md:text-base">
               Menghadirkan kenyamanan dan keandalan medis untuk hasil estetika yang optimal dan aman.
@@ -142,7 +142,7 @@ export function ClinicClientPage() {
             {/* Location Map */}
             <div className="h-[300px] md:h-[400px] rounded-2xl overflow-hidden border border-border/50 shadow-xl relative">
               <iframe
-                title="Peta Lokasi Kantor Pusat Dr. Michael / MH Clinic"
+                title="Peta Lokasi Kantor Pusat Dr. Michael / MH Aesthetic Clinic"
                 src={clinicMapEmbedUrl}
                 width="100%"
                 height="100%"
@@ -161,7 +161,7 @@ export function ClinicClientPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-2xl md:text-4xl font-display font-bold mb-3">
-              Pertanyaan Seputar MH Clinic
+              Pertanyaan Seputar MH Aesthetic Clinic
             </h2>
             <p className="text-muted-foreground max-w-xl mx-auto text-sm md:text-base">
               Temukan informasi penting seputar rencana pembukaan dan layanan klinik kecantikan kami.

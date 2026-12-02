@@ -3,7 +3,7 @@ import type { TestimonialItem } from "@/shared/components/testimonials";
 import { LAW_FIRM_MAPS_EMBED_URL, WHATSAPP_PHONE, EMAIL_ADDRESS, LOCATION_ADDRESS } from "@/app/constants/links";
 
 export const lawFirmHero = {
-  title: "Penasihat Hukum",
+  title: "Michael, Antonius & Co. Law Firm",
   subtitle:
     "Melindungi kepentingan Anda dengan keunggulan tanpa kompromi dan presisi strategis.",
   imageSrc: "/images/law-scale.jpeg",
@@ -39,7 +39,9 @@ export const lawFirmStats = [
   "Jaringan Hukum Nasional",
 ];
 
-export const lawFirmTeam = [
+import type { PartnerItem } from "@/shared/components/partner-cards";
+
+export const lawFirmTeam: PartnerItem[] = [
   {
     name: "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
     role: "Founder & Executive Partner",
@@ -49,8 +51,16 @@ export const lawFirmTeam = [
   {
     name: "Antonius Edwin, S.H.",
     role: "Managing Partner",
-    spec: "Litigasi",
+    spec: "Litigasi & Sengketa Bisnis",
+    badge: "NIA: 17.02077",
     image: "/images/managing-partner-antonius.jpg",
+  },
+  {
+    name: "Yohanes Martien, S.H., M.Kn.",
+    role: "Partner",
+    spec: "Hukum Korporasi & Properti",
+    badge: "NIA: 24.01528",
+    image: "/images/partner-yohanes.jpg",
   },
 ];
 

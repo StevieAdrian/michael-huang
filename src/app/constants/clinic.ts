@@ -2,9 +2,9 @@ import { Sparkles, Shield, Clock, Award, Smile, Phone, Mail, MapPin } from "luci
 import { GOOGLE_MAPS_EMBED_URL, WHATSAPP_PHONE, EMAIL_ADDRESS, LOCATION_ADDRESS } from "@/app/constants/links";
 
 export const clinicHero = {
-  title: "MH Clinic",
+  title: "MH Aesthetic Clinic",
   subtitle:
-    "Klinik Estetika & Kecantikan Premium di Jakarta Barat. Menghadirkan perawatan kulit, wajah, dan tubuh modern berstandar tinggi yang dirancang khusus untuk kesehatan dan pancaran alami kulit Anda. Segera hadir untuk mendefinisikan kembali arti kecantikan sejati Anda.",
+    "Klinik Kecantikan & Estetika Premium di Jakarta Barat — Coming Soon 2027. Menghadirkan perawatan kulit, wajah, dan tubuh modern berstandar tinggi yang dirancang khusus untuk kesehatan dan pancaran alami kulit Anda.",
   align: "left" as const,
 };
 
@@ -58,7 +58,7 @@ export const clinicContacts = [
   { icon: Phone, text: `+${WHATSAPP_PHONE}` },
   { icon: Mail, text: EMAIL_ADDRESS },
   { icon: MapPin, text: LOCATION_ADDRESS },
-  { icon: Clock, text: "Opening Soon - Ikuti WhatsApp untuk Update" },
+  { icon: Clock, text: "Coming Soon 2027 — Ikuti WhatsApp untuk Update" },
 ];
 
 export const clinicMapEmbedUrl = GOOGLE_MAPS_EMBED_URL;
@@ -66,11 +66,11 @@ export const clinicMapEmbedUrl = GOOGLE_MAPS_EMBED_URL;
 export const clinicGalleryImages = [
   {
     url: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=1200",
-    title: "Perawatan Wajah Premium di MH Clinic Jakarta",
+    title: "Perawatan Wajah Premium di MH Aesthetic Clinic Jakarta",
   },
   {
     url: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=1200",
-    title: "Ruang Perawatan dan Ambiance Klinik Estetika Modern",
+    title: "Ruang Perawatan dan Ambiance Klinik Kecantikan Modern",
   },
   {
     url: "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&q=80&w=1200",
@@ -80,23 +80,23 @@ export const clinicGalleryImages = [
 
 export const clinicFaqs = [
   {
-    q: "Kapan MH Clinic akan resmi dibuka (Opening)?",
-    a: "MH Clinic saat ini sedang dalam tahap persiapan akhir untuk memberikan layanan terbaik. Pembukaan resmi direncanakan dalam waktu dekat. Anda dapat menghubungi WhatsApp kami untuk masuk ke daftar prioritas (early-bird list) dan mendapatkan informasi diskon pembukaan pertama.",
+    q: "Kapan MH Aesthetic Clinic akan resmi dibuka (Opening)?",
+    a: "MH Aesthetic Clinic (Klinik Kecantikan) dijadwalkan hadir pada tahun 2027 (Coming Soon 2027). Saat ini kami sedang dalam tahap persiapan fasilitas dan tim medis terbaik. Anda dapat menghubungi WhatsApp kami untuk masuk ke daftar prioritas (early-bird list) dan mendapatkan informasi pembukaan pertama.",
   },
   {
     q: "Layanan kecantikan apa saja yang akan tersedia?",
     a: "Kami akan menghadirkan berbagai perawatan estetika modern seperti Facial Glow, Laser Skin Rejuvenation, Anti-Aging Treatment, Acne Clear Solution, serta konsultasi masalah kulit wajah dan tubuh secara komprehensif bersama dokter ahli.",
   },
   {
-    q: "Di mana lokasi MH Clinic?",
-    a: "MH Clinic berlokasi di area strategis Jakarta Barat, bertempat di Dr. Michael Building, Ruko Mutiara Taman Palem Blok C8 No 23-26, Cengkareng Timur, Jakarta Barat.",
+    q: "Di mana lokasi MH Aesthetic Clinic?",
+    a: "MH Aesthetic Clinic berlokasi di area strategis Jakarta Barat, bertempat di Dr. Michael Building, Ruko Mutiara Taman Palem Blok C8 No 23-26, Cengkareng Timur, Jakarta Barat.",
   },
   {
     q: "Bagaimana cara mendapatkan info promo pembukaan (opening promo)?",
-    a: "Caranya sangat mudah! Cukup klik tombol 'Daftar Antrean Prioritas' atau hubungi kami melalui tautan WhatsApp yang tersedia di situs ini. Kami akan mendaftarkan nomor Anda untuk menerima info promo eksklusif dan diskon hingga 50% khusus bagi pendaftar awal menjelang hari pembukaan.",
+    a: "Caranya sangat mudah! Cukup klik tombol 'Daftar Prioritas via WhatsApp' yang tersedia di situs ini. Kami akan mendaftarkan nomor Anda untuk menerima informasi terbaru dan penawaran eksklusif menjelang pembukaan resmi di tahun 2027.",
   },
   {
-    q: "Apakah produk dan perawatan di MH Clinic aman?",
+    q: "Apakah produk dan perawatan di MH Aesthetic Clinic aman?",
     a: "Ya, kebersihan, keamanan, dan kesehatan kulit Anda adalah prioritas utama kami. Seluruh perawatan dilakukan menggunakan alat medis berstandar internasional yang disterilisasi secara ketat dan produk perawatan kami telah teregistrasi resmi di BPOM RI.",
   },
 ];

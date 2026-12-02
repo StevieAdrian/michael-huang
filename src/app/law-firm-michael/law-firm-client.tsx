@@ -31,6 +31,7 @@ import { TestimonialCarousel } from "@/shared/components/testimonial-carousel";
 import { LAW_FIRM_FORM_WHATSAPP_URL, WHATSAPP_PHONE } from "@/app/constants/links";
 import { Gallery } from "@/shared/components/gallery";
 import { ArticleCards } from "@/shared/components/article-cards";
+import { PartnerCards } from "@/shared/components/partner-cards";
 
 export function LawFirmClientPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -205,41 +206,11 @@ export function LawFirmClientPage() {
         </div>
       </section>
 
-      <section className="py-12 md:py-24 bg-background">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-5xl font-display font-bold mb-4">
-            Partner Kami
-          </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto mb-12">
-            Pakar hukum terkemuka dengan pengalaman gabungan puluhan tahun dalam menangani kasus-kasus berisiko tinggi.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            {lawFirmTeam.map((lawyer, i) => (
-              <div
-                key={i}
-                className="group relative overflow-hidden rounded-2xl aspect-[3/4]"
-              >
-                <img
-                  src={lawyer.image}
-                  alt={lawyer.name || "Partner law firm"}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent opacity-90" />
-                <div className="absolute bottom-0 left-0 w-full p-6 md:p-8 text-left">
-                  <p className="text-gold font-semibold text-sm mb-1">
-                    {lawyer.spec}
-                  </p>
-                  <h3 className="text-2xl font-display font-bold text-foreground">
-                    {lawyer.name}
-                  </h3>
-                  <p className="text-muted-foreground">{lawyer.role}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <PartnerCards
+        title="Partner Kami"
+        subtitle="Pakar hukum terkemuka dengan pengalaman gabungan puluhan tahun dalam menangani kasus-kasus berisiko tinggi."
+        partners={lawFirmTeam}
+      />
 
       <Gallery 
         images={lawFirmGalleryImages} 

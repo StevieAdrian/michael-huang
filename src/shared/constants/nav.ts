@@ -1,5 +1,6 @@
 export const legalNavItems = [
   { name: "Law Firm", footerName: "Law Firm Jakarta", path: "/law-firm-michael" },
+  { name: "Konsultan Pajak", footerName: "Konsultan Pajak (Tax)", path: "/tax-consultant-michael" },
   { name: "Notaris", footerName: "Notaris Jakarta Barat", path: "/notaris-michael" },
   { name: "PPAT", footerName: "PPAT Jakarta Barat", path: "/ppat-michael" },
   { name: "Konsultasi Hukum", footerName: "Konsultasi Hukum", path: "/law-consulting-michael" },
@@ -14,7 +15,8 @@ export const navItems = [
   { name: "Gereja", path: "/glory-ministry-church" },
   { name: "Musik", path: "/musik-production-michael" },
   { name: "Podcast", path: "/podcast-michael" },
-  { name: "MH Clinic", path: "/mh-clinic" },
+  { name: "MH Aesthetic", path: "/mh-clinic" },
+  { name: "Web Agency", path: "/software-house-michael" },
 ];
 
 export const mainNavItems = navItems.slice(1);

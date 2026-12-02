@@ -129,6 +129,31 @@ const nextConfig: NextConfig = {
         destination: "/musik-production-michael/:path*",
         permanent: true,
       },
+      {
+        source: "/tax-consultant/:path*",
+        destination: "/tax-consultant-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/konsultan-pajak/:path*",
+        destination: "/tax-consultant-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/software-house/:path*",
+        destination: "/software-house-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/web-agency/:path*",
+        destination: "/software-house-michael/:path*",
+        permanent: true,
+      },
+      {
+        source: "/mh-aesthetic-clinic/:path*",
+        destination: "/mh-clinic/:path*",
+        permanent: true,
+      },
     ];
   },
 

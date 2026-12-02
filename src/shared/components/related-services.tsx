@@ -4,6 +4,7 @@ import Link from "next/link";
 
 const allServices = [
   { label: "Law Firm", href: "/law-firm-michael" },
+  { label: "Konsultan Pajak", href: "/tax-consultant-michael" },
   { label: "Notaris", href: "/notaris-michael" },
   { label: "PPAT", href: "/ppat-michael" },
   { label: "Konsultasi Hukum", href: "/law-consulting-michael" },
@@ -14,7 +15,8 @@ const allServices = [
   { label: "Gereja", href: "/glory-ministry-church" },
   { label: "Music Production", href: "/musik-production-michael" },
   { label: "Podcast", href: "/podcast-michael" },
-  { label: "MH Clinic", href: "/mh-clinic" },
+  { label: "MH Aesthetic Clinic", href: "/mh-clinic" },
+  { label: "Software House & Web Agency", href: "/software-house-michael" },
 ];
 
 export function RelatedServices({ currentPath }: { currentPath: string }) {

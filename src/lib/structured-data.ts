@@ -464,7 +464,7 @@ export function generateHomepageFAQSchema() {
     },
     {
       q: "Berapa lama proses pendirian PT?",
-      a: "Pendirian PT (Perseroan Terbatas) memakan waktu 2-4 minggu, mencakup pembuatan Akta Pendirian di Notaris, pengesahan Kemenkumham, dan pengurusan NIB melalui sistem OSS untuk izin operasional dan NPWP perusahaan."
+      a: "Pendirian PT (Perseroan Terbatas) memakan waktu 1-2 minggu, mencakup pembuatan Akta Pendirian di Notaris, pengesahan Kemenkumham, dan pengurusan NIB melalui sistem OSS untuk izin operasional dan NPWP perusahaan."
     },
     {
       q: "Berapa lama pembuatan Akta Jual Beli properti?",
@@ -621,14 +621,46 @@ export function generateServiceListSchema() {
         item: {
           "@type": "Service",
           "@id": `${seoConfig.siteUrl}/mh-clinic#service`,
-          name: "MH Clinic Beauty & Estetika (Opening Soon)",
-          description: "Premium beauty clinic providing skin treatments, laser therapy, and anti-aging solutions.",
+          name: "MH Aesthetic Clinic - Klinik Kecantikan (Coming Soon 2027)",
+          description: "Klinik kecantikan dan estetika premium di Jakarta Barat yang akan hadir pada tahun 2027.",
           provider: {
             "@type": "BeautySalon",
-            name: "MH Clinic"
+            name: "MH Aesthetic Clinic"
           },
           areaServed: "Jakarta",
           serviceType: "Beauty and Esthetics"
+        }
+      },
+      {
+        "@type": "ListItem",
+        position: 9,
+        item: {
+          "@type": "Service",
+          "@id": `${seoConfig.siteUrl}/tax-consultant-michael#service`,
+          name: "Michael, Anthony & Co. Tax Consultant",
+          description: "Konsultan pajak berlisensi resmi Tingkat C (KEP-213/IP.C/PJ/2015) untuk pelaporan SPT, tax planning, dan sengketa pajak.",
+          provider: {
+            "@type": "AccountingService",
+            name: "Michael, Anthony & Co. Tax Consultant"
+          },
+          areaServed: "Jakarta",
+          serviceType: "Tax Consulting"
+        }
+      },
+      {
+        "@type": "ListItem",
+        position: 10,
+        item: {
+          "@type": "Service",
+          "@id": `${seoConfig.siteUrl}/software-house-michael#service`,
+          name: "Software House & Web Agency",
+          description: "Pengembangan website profesional, aplikasi web kustom, e-commerce, dan optimasi Technical SEO bersama Partner Alexander.",
+          provider: {
+            "@type": "ProfessionalService",
+            name: "Software House & Web Agency — Michael Huang Ecosystem"
+          },
+          areaServed: "Indonesia",
+          serviceType: "Software Development & Web Agency"
         }
       }
     ]
@@ -694,29 +726,116 @@ export function generateClinicSchema() {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
     "@id": `${seoConfig.siteUrl}/mh-clinic#clinic`,
-    "name": "MH Clinic - Klinik Kecantikan Jakarta",
-    "description": "Klinik kecantikan premium dari Dr. Michael di Jakarta Barat yang segera hadir (Opening Soon). Menyediakan layanan perawatan kulit, estetika, anti-aging, dan perawatan kecantikan modern.",
-    "url": `${seoConfig.siteUrl}/mh-clinic`,
-    "telephone": "+62-811-8889-6097",
-    "priceRange": "$$$",
-    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=1200",
-    "address": {
+    name: "MH Aesthetic Clinic - Klinik Kecantikan Jakarta (Coming Soon 2027)",
+    description:
+      "MH Aesthetic Clinic (Klinik Kecantikan) — Klinik estetika & kecantikan premium dari Dr. Michael di Jakarta Barat yang akan hadir pada tahun 2027 (Coming Soon 2027).",
+    url: `${seoConfig.siteUrl}/mh-clinic`,
+    telephone: "+62-811-8889-6097",
+    priceRange: "$$$",
+    image:
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=1200",
+    address: {
       "@type": "PostalAddress",
-      "streetAddress": "Ruko Mutiara Taman Palem Blok C8 No 23-26, Cengkareng Timur",
-      "addressLocality": "Jakarta Barat",
-      "addressRegion": "DKI Jakarta",
-      "postalCode": "11730",
-      "addressCountry": "ID"
+      streetAddress: "Ruko Mutiara Taman Palem Blok C8 No 23-26, Cengkareng Timur",
+      addressLocality: "Jakarta Barat",
+      addressRegion: "DKI Jakarta",
+      postalCode: "11730",
+      addressCountry: "ID",
     },
-    "geo": {
+    geo: {
       "@type": "GeoCoordinates",
-      "latitude": -6.13891866018095,
-      "longitude": 106.73066707400585
+      latitude: -6.13891866018095,
+      longitude: 106.73066707400585,
     },
-    "areaServed": {
+    areaServed: {
       "@type": "City",
-      "name": "Jakarta"
-    }
+      name: "Jakarta",
+    },
+  };
+}
+
+export function generateTaxConsultantSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "@id": `${seoConfig.siteUrl}/tax-consultant-michael#tax-consultant`,
+    name: "Michael, Anthony & Co. Tax Consultant",
+    description:
+      "Konsultan Pajak berlisensi resmi Tingkat C berdasarkan Keputusan Direktur Jenderal Pajak Nomor KEP-213/IP.C/PJ/2015. Dipimpin bersama Partner Anthony Sutanto, S.E., Ak., M.Ak., CA.",
+    url: `${seoConfig.siteUrl}/tax-consultant-michael`,
+    telephone: "+62-811-8889-6097",
+    email: "contact@michaelhuang.id",
+    priceRange: "$$",
+    image: seoConfig.organization.logo,
+    logo: seoConfig.organization.logo,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Ruko Mutiara Taman Palem Blok C8 No 23-26, Cengkareng Timur",
+      addressLocality: "Jakarta Barat",
+      addressRegion: "DKI Jakarta",
+      postalCode: "11730",
+      addressCountry: "ID",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: -6.13891866018095,
+      longitude: 106.73066707400585,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "08:00",
+        closes: "17:00",
+      },
+    ],
+    employee: [
+      {
+        "@type": "Person",
+        name: "Anthony Sutanto, S.E., Ak., M.Ak., CA.",
+        jobTitle: "Partner — Konsultan Pajak Tingkat C (KEP-213/IP.C/PJ/2015)",
+      },
+    ],
+    areaServed: {
+      "@type": "City",
+      name: "Jakarta",
+    },
+  };
+}
+
+export function generateSoftwareHouseSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": `${seoConfig.siteUrl}/software-house-michael#software-house`,
+    name: "Software House & Web Agency — Michael Huang Ecosystem",
+    description:
+      "Layanan Software House dan Web Agency profesional di Jakarta bersama Partner Alexander. Jasa pembuatan website, aplikasi web kustom, e-commerce, UI/UX, dan Technical SEO.",
+    url: `${seoConfig.siteUrl}/software-house-michael`,
+    telephone: "+62-811-8889-6097",
+    email: "contact@michaelhuang.id",
+    priceRange: "$$",
+    image: seoConfig.organization.logo,
+    logo: seoConfig.organization.logo,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Ruko Mutiara Taman Palem Blok C8 No 23-26, Cengkareng Timur",
+      addressLocality: "Jakarta Barat",
+      addressRegion: "DKI Jakarta",
+      postalCode: "11730",
+      addressCountry: "ID",
+    },
+    employee: [
+      {
+        "@type": "Person",
+        name: "Alexander",
+        jobTitle: "Partner — Software House & Web Agency",
+      },
+    ],
+    areaServed: {
+      "@type": "Country",
+      name: "Indonesia",
+    },
   };
 }
 

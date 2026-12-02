@@ -5,10 +5,11 @@ import { generateLegalServiceSchema , generateBreadcrumbSchema } from "@/lib/str
 import { StructuredData } from "@/shared/components/StructuredData";
 
 export const metadata: Metadata = {
-  title: "Law Firm Jakarta | Pengacara Korporasi & Litigasi | Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
+  title: "Michael, Antonius & Co. Law Firm Jakarta | Pengacara Korporasi & Litigasi",
   description:
-    "Law firm profesional di Jakarta. Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. menangani hukum korporasi, litigasi perdata & komersial, merger & akuisisi (M&A), hukum properti, dan hukum keluarga. Konsultasi hukum terpercaya.",
+    "Michael, Antonius & Co. Law Firm — Firma hukum profesional di Jakarta dengan Managing Partner Antonius Edwin, S.H. (NIA 17.02077) dan Partner Yohanes Martien, S.H., M.Kn. (NIA 24.01528). Menangani hukum korporasi, litigasi perdata & komersial, M&A, properti, dan keluarga.",
   keywords: [
+    "Michael Antonius & Co Law Firm",
     "law firm jakarta",
     "pengacara jakarta",
     "pengacara korporasi jakarta",
@@ -16,12 +17,14 @@ export const metadata: Metadata = {
     "konsultasi hukum jakarta",
     "pengacara bisnis jakarta",
     "firma hukum jakarta barat",
+    "Antonius Edwin S.H.",
+    "Yohanes Martien S.H. M.Kn.",
     "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. pengacara",
     "hukum korporasi jakarta",
   ],
   openGraph: generateOGMetadata(
-    "Law Firm Jakarta | Pengacara Korporasi & Litigasi | Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
-    "Law firm profesional di Jakarta. Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. menangani hukum korporasi, litigasi perdata & komersial, merger & akuisisi (M&A), hukum properti, dan hukum keluarga. Konsultasi hukum terpercaya.",
+    "Michael, Antonius & Co. Law Firm Jakarta | Pengacara Korporasi & Litigasi",
+    "Michael, Antonius & Co. Law Firm — Firma hukum profesional di Jakarta. Menangani hukum korporasi, litigasi perdata & komersial, merger & akuisisi (M&A), hukum properti, dan hukum keluarga.",
     `${seoConfig.siteUrl}/og-image.png`,
     `${seoConfig.siteUrl}/law-firm-michael`
   ),

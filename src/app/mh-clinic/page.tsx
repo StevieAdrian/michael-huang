@@ -6,12 +6,14 @@ import { StructuredData } from "@/shared/components/StructuredData";
 import { clinicFaqs } from "@/app/constants/clinic";
 
 export const metadata: Metadata = {
-  title: "MH Clinic | Klinik Kecantikan Premium Jakarta Barat | Dr. Michael",
+  title: "MH Aesthetic Clinic | Klinik Kecantikan Premium Jakarta Barat — Coming Soon 2027",
   description:
-    "MH Clinic - Klinik Kecantikan & Estetika Premium dari Dr. Michael di Cengkareng, Jakarta Barat. Menghadirkan perawatan kulit, laser rejuvenation, anti-aging & facial glow. Opening Soon!",
+    "MH Aesthetic Clinic (Klinik Kecantikan) — Klinik Estetika & Kecantikan Premium dari Dr. Michael di Cengkareng, Jakarta Barat. Menghadirkan perawatan kulit, laser rejuvenation, anti-aging & facial glow. Coming Soon 2027!",
   keywords: [
+    "MH Aesthetic Clinic",
+    "MH Aestetic Clinic",
     "MH Clinic",
-    "MH Clinic kecantikan",
+    "MH Aesthetic Clinic kecantikan",
     "klinik kecantikan jakarta barat",
     "klinik estetika jakarta barat",
     "klinik kecantikan cengkareng",
@@ -23,8 +25,8 @@ export const metadata: Metadata = {
     "klinik kecantikan dr michael",
   ],
   openGraph: generateOGMetadata(
-    "MH Clinic | Klinik Kecantikan Premium Jakarta Barat | Dr. Michael",
-    "MH Clinic - Klinik Kecantikan & Estetika Premium dari Dr. Michael di Cengkareng, Jakarta Barat. Menghadirkan perawatan kulit, laser rejuvenation, anti-aging & facial glow. Opening Soon!",
+    "MH Aesthetic Clinic | Klinik Kecantikan Premium Jakarta Barat — Coming Soon 2027",
+    "MH Aesthetic Clinic (Klinik Kecantikan) — Klinik Estetika & Kecantikan Premium dari Dr. Michael di Cengkareng, Jakarta Barat. Coming Soon 2027!",
     `${seoConfig.siteUrl}/og-image.png`,
     `${seoConfig.siteUrl}/mh-clinic`
   ),
@@ -46,7 +48,7 @@ export default function ClinicPage() {
       <StructuredData data={faqSchema} />
       <StructuredData data={generateBreadcrumbSchema([
         { name: "Beranda", url: "https://www.michaelhuang.id/" },
-        { name: "MH Clinic", url: "https://www.michaelhuang.id/mh-clinic" }
+        { name: "MH Aesthetic Clinic", url: "https://www.michaelhuang.id/mh-clinic" }
       ])} />
       <ClinicClientPage />
     </>

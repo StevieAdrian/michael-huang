@@ -9,18 +9,30 @@ import {
   Mic2,
   Mic,
   Sparkles,
+  Calculator,
+  Code2,
 } from "lucide-react";
 
 export const services = [
   {
     title: "Law Firm",
     description:
-      "Konsultasi hukum korporat, litigasi, dan pendampingan hukum strategis untuk individu dan perusahaan.",
+      "Michael, Antonius & Co. Law Firm — Konsultasi hukum korporat, litigasi, dan pendampingan hukum strategis untuk individu dan perusahaan.",
     icon: Scale,
     href: "/law-firm-michael",
     color: "from-blue-900/50 to-slate-900/50",
     border: "group-hover:border-blue-500/50",
     tag: "Hukum",
+  },
+  {
+    title: "Konsultan Pajak",
+    description:
+      "Michael, Anthony & Co. Tax Consultant — Konsultan Pajak berlisensi Tingkat C untuk pelaporan SPT, tax planning, dan sengketa pajak.",
+    icon: Calculator,
+    href: "/tax-consultant-michael",
+    color: "from-sky-900/50 to-slate-900/50",
+    border: "group-hover:border-sky-500/50",
+    tag: "Hukum & Pajak",
   },
   {
     title: "Notaris",
@@ -103,13 +115,23 @@ export const services = [
     tag: "Konten",
   },
   {
-    title: "MH Clinic",
+    title: "MH Aesthetic Clinic",
     description:
-      "Klinik kecantikan premium yang segera hadir. Perawatan kulit dan estetika modern berstandar tinggi.",
+      "Klinik Kecantikan & Estetika premium — Coming Soon 2027. Perawatan kulit dan estetika modern berstandar tinggi.",
     icon: Sparkles,
     href: "/mh-clinic",
     color: "from-pink-900/50 to-slate-900/50",
     border: "group-hover:border-pink-500/50",
     tag: "Kecantikan",
+  },
+  {
+    title: "Software House & Web Agency",
+    description:
+      "Pengembangan website profesional, aplikasi web kustom, e-commerce, dan solusi digital bersama Partner Alexander.",
+    icon: Code2,
+    href: "/software-house-michael",
+    color: "from-cyan-900/50 to-slate-900/50",
+    border: "group-hover:border-cyan-500/50",
+    tag: "Teknologi",
   },
 ];

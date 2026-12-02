@@ -5,7 +5,7 @@ export const legalFaqs = [
   },
   {
     q: "Bagaimana tahapan mendirikan perusahaan PT atau PMA?",
-    a: "Pendirian PT (Perseroan Terbatas) atau PMA (Penanaman Modal Asing) dimulai dari penyiapan Akta Pendirian di Notaris yang memuat struktur modal, pengurus, dan bidang usaha (KBLI). Selanjutnya, akta didaftarkan ke Kemenkumham untuk disahkan. Setelah itu, pengurusan NIB (Nomor Induk Berusaha) dilakukan melalui platform OSS untuk izin operasional dan NPWP perusahaan. Khusus PMA, ada ketentuan batas kepemilikan asing yang harus disesuaikan. Proses ini normalnya selesai dalam 2-4 minggu."
+    a: "Pendirian PT (Perseroan Terbatas) atau PMA (Penanaman Modal Asing) dimulai dari penyiapan Akta Pendirian di Notaris yang memuat struktur modal, pengurus, dan bidang usaha (KBLI). Selanjutnya, akta didaftarkan ke Kemenkumham untuk disahkan. Setelah itu, pengurusan NIB (Nomor Induk Berusaha) dilakukan melalui platform OSS untuk izin operasional dan NPWP perusahaan. Khusus PMA, ada ketentuan batas kepemilikan asing yang harus disesuaikan. Proses ini normalnya selesai dalam 1-2 minggu."
   },
   {
     q: "Berapa biayanya untuk mendapatkan konsultasi dan pengurusan legal?",

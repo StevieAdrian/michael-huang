@@ -71,9 +71,16 @@ export const seoConfig = {
     "Akta Jual Beli Tanah",
     "Christian Ministry",
     "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. Podcast",
+    "MH Aesthetic Clinic",
     "MH Clinic",
     "Klinik Kecantikan Jakarta Barat",
-    "Klinik Estetika Jakarta Barat"
+    "Klinik Estetika Jakarta Barat",
+    "Michael Anthony & Co Tax Consultant",
+    "Konsultan Pajak Jakarta Barat",
+    "Konsultan Pajak Tingkat C",
+    "Software House Jakarta",
+    "Web Agency Jakarta",
+    "Jasa Pembuatan Website Jakarta"
   ] as const,
 
   // Verification codes
