@@ -17,6 +17,7 @@ const allServices = [
   { label: "Podcast", href: "/podcast-michael" },
   { label: "MH Aesthetic Clinic", href: "/mh-clinic" },
   { label: "Software House & Web Agency", href: "/software-house-michael" },
+  { label: "MH Bespoke Tailor", href: "https://tailor.michaelhuang.id" },
 ];
 
 export function RelatedServices({ currentPath }: { currentPath: string }) {

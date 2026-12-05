@@ -17,6 +17,7 @@ export const navItems = [
   { name: "Podcast", path: "/podcast-michael" },
   { name: "MH Aesthetic", path: "/mh-clinic" },
   { name: "Web Agency", path: "/software-house-michael" },
+  { name: "Tailor", path: "https://tailor.michaelhuang.id" },
 ];
 
 export const mainNavItems = navItems.slice(1);

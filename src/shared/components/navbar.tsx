@@ -152,7 +152,7 @@ export function Navbar() {
             </Link>
 
             {/* Desktop Nav */}
-            <nav className="hidden lg:flex items-center gap-5 xl:gap-8">
+            <nav className="hidden lg:flex items-center gap-4 xl:gap-6">
               <Link
                 href="/"
                 className={cn(

@@ -11,6 +11,7 @@ import {
   Sparkles,
   Calculator,
   Code2,
+  Scissors,
 } from "lucide-react";
 
 export const services = [
@@ -133,5 +134,15 @@ export const services = [
     color: "from-cyan-900/50 to-slate-900/50",
     border: "group-hover:border-cyan-500/50",
     tag: "Teknologi",
+  },
+  {
+    title: "MH Bespoke Tailor",
+    description:
+      "Jasa home service pembuatan & custom jas pria di Jakarta. Tailor datang langsung ke rumah atau kantor Anda untuk ukur badan hingga fitting.",
+    icon: Scissors,
+    href: "https://tailor.michaelhuang.id",
+    color: "from-amber-900/50 to-slate-900/50",
+    border: "group-hover:border-amber-500/50",
+    tag: "Fashion",
   },
 ];
