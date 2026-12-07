@@ -1,4 +1,0 @@
-Sitemap: https://tailor.michaelhuang.id/sitemap.xml
-
-User-agent: *
-Allow: /
