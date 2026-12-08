@@ -14,8 +14,10 @@ import { article as article12 } from "./akta-jaminan-fidusia-notaris";
 import { article as article13 } from "./cara-memilih-notaris-tepat";
 import { article as article14 } from "./akta-perjanjian-sewa-menyewa";
 import { article as article15 } from "./peran-notaris-pendirian-koperasi";
+import { article as article16 } from "./perubahan-anggaran-dasar-pt";
+import { article as article17 } from "./persiapan-rups-pt";
 
-const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15]);
+const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17]);
 
 export const notarisArticles = catalog.articles;
 export const notarisArticleDetails = catalog.details;

@@ -14,8 +14,10 @@ import { article as article12 } from "./litigasi-vs-arbitrase-sengketa";
 import { article as article13 } from "./kontrak-kerja-hak-kewajiban";
 import { article as article14 } from "./somasi-sengketa-perdata";
 import { article as article15 } from "./mengumpulkan-bukti-sengketa-bisnis";
+import { article as article16 } from "./klausul-pengakhiran-kontrak-bisnis";
+import { article as article17 } from "./sengketa-pemegang-saham-langkah-awal";
 
-const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15]);
+const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17]);
 
 export const lawFirmArticles = catalog.articles;
 export const lawFirmArticleDetails = catalog.details;

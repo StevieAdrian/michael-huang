@@ -14,8 +14,10 @@ import { article as article12 } from "./pajak-jual-beli-tanah-bphtb-pph";
 import { article as article13 } from "./roya-penghapusan-hak-tanggungan";
 import { article as article14 } from "./sertifikat-tanah-hilang-pengganti";
 import { article as article15 } from "./perbedaan-shm-hgb-hgu";
+import { article as article16 } from "./perbedaan-pengecekan-sertipikat-skpt";
+import { article as article17 } from "./sertipikat-elektronik-transaksi-tanah";
 
-const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15]);
+const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17]);
 
 export const ppatArticles = catalog.articles;
 export const ppatArticleDetails = catalog.details;

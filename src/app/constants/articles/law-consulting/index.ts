@@ -14,8 +14,10 @@ import { article as article12 } from "./perizinan-usaha-oss-panduan";
 import { article as article13 } from "./compliance-perusahaan-kepatuhan-hukum";
 import { article as article14 } from "./review-kontrak-vendor";
 import { article as article15 } from "./kebijakan-privasi-layanan-digital";
+import { article as article16 } from "./legal-checkup-bisnis-tahunan";
+import { article as article17 } from "./kebijakan-privasi-website-bisnis";
 
-const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15]);
+const catalog = createArticleCatalog([article1, article2, article3, article4, article5, article6, article7, article8, article9, article10, article11, article12, article13, article14, article15, article16, article17]);
 
 export const lawConsultingArticles = catalog.articles;
 export const lawConsultingArticleDetails = catalog.details;
