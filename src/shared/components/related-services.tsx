@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 
+const BUSINESS_URL = "https://business.michaelhuang.id";
+
 const allServices = [
   { label: "Law Firm", href: "/law-firm-michael" },
   { label: "Konsultan Pajak", href: "/tax-consultant-michael" },
@@ -9,15 +11,15 @@ const allServices = [
   { label: "PPAT", href: "/ppat-michael" },
   { label: "Konsultasi Hukum", href: "/law-consulting-michael" },
   { label: "FAQ Hukum", href: "/indonesia-legal-faq" },
-  { label: "Kost Premium", href: "/kost-gemini-koolkost" },
-  { label: "Warteg Gemini", href: "/warteg-gemini" },
-  { label: "Franchise", href: "/franchise-michael" },
-  { label: "Gereja", href: "/glory-ministry-church" },
-  { label: "Music Production", href: "/musik-production-michael" },
-  { label: "Podcast", href: "/podcast-michael" },
-  { label: "MH Aesthetic Clinic", href: "/mh-clinic" },
-  { label: "Software House & Web Agency", href: "/software-house-michael" },
-  { label: "MH Bespoke Tailor", href: "https://tailor.michaelhuang.id" },
+  { label: "Kost Premium", href: `${BUSINESS_URL}/kost-gemini-koolkost` },
+  { label: "Warteg Gemini", href: `${BUSINESS_URL}/warteg-gemini` },
+  { label: "Franchise", href: `${BUSINESS_URL}/franchise-michael` },
+  { label: "Gereja", href: `${BUSINESS_URL}/glory-ministry-church` },
+  { label: "Music Production", href: `${BUSINESS_URL}/musik-production-michael` },
+  { label: "Podcast", href: `${BUSINESS_URL}/podcast-michael` },
+  { label: "MH Aesthetic Clinic", href: `${BUSINESS_URL}/mh-clinic` },
+  { label: "Software House & Web Agency", href: `${BUSINESS_URL}/software-house-michael` },
+  { label: "MH Bespoke Tailor", href: `${BUSINESS_URL}/tailor-michael` },
 ];
 
 export function RelatedServices({ currentPath }: { currentPath: string }) {
@@ -29,15 +31,25 @@ export function RelatedServices({ currentPath }: { currentPath: string }) {
         Layanan Lainnya
       </h2>
       <div className="flex flex-wrap gap-2">
-        {links.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            className="px-3 py-1.5 text-sm rounded-lg border border-border bg-card text-muted-foreground hover:text-gold hover:border-gold/50 transition-colors"
-          >
-            {item.label}
-          </Link>
-        ))}
+        {links.map((item) =>
+          item.href.startsWith("http") ? (
+            <a
+              key={item.href}
+              href={item.href}
+              className="px-3 py-1.5 text-sm rounded-lg border border-border bg-card text-muted-foreground hover:text-gold hover:border-gold/50 transition-colors"
+            >
+              {item.label}
+            </a>
+          ) : (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="px-3 py-1.5 text-sm rounded-lg border border-border bg-card text-muted-foreground hover:text-gold hover:border-gold/50 transition-colors"
+            >
+              {item.label}
+            </Link>
+          )
+        )}
       </div>
     </section>
   );

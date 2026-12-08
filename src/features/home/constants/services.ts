@@ -61,7 +61,7 @@ export const services = [
     description:
       "Dua lokasi hunian premium di Jakarta — kamar modern, fasilitas lengkap, lingkungan aman dan nyaman.",
     icon: HomeIcon,
-    href: "/kost-gemini-koolkost",
+    href: "https://business.michaelhuang.id/kost-gemini-koolkost",
     color: "from-orange-900/50 to-slate-900/50",
     border: "group-hover:border-orange-500/50",
     tag: "Properti",
@@ -71,7 +71,7 @@ export const services = [
     description:
       "Masakan lokal autentik yang diangkat dengan bahan premium dan presentasi modern. Catering tersedia.",
     icon: Coffee,
-    href: "/warteg-gemini",
+    href: "https://business.michaelhuang.id/warteg-gemini",
     color: "from-red-900/50 to-slate-900/50",
     border: "group-hover:border-red-500/50",
     tag: "Kuliner",
@@ -81,7 +81,7 @@ export const services = [
     description:
       "Komunitas iman yang penuh kasih. Jadwal ibadah, kegiatan, dan persembahan online tersedia.",
     icon: Heart,
-    href: "/glory-ministry-church",
+    href: "https://business.michaelhuang.id/glory-ministry-church",
     color: "from-rose-900/50 to-slate-900/50",
     border: "group-hover:border-rose-500/50",
     tag: "Ibadah",
@@ -91,7 +91,7 @@ export const services = [
     description:
       "Studio rekaman profesional, aransemen, mixing & mastering untuk artis, korporat, dan gereja.",
     icon: Mic2,
-    href: "/musik-production-michael",
+    href: "https://business.michaelhuang.id/musik-production-michael",
     color: "from-yellow-900/50 to-slate-900/50",
     border: "group-hover:border-yellow-500/50",
     tag: "Seni",
@@ -101,7 +101,7 @@ export const services = [
     description:
       "Obrolan mendalam tentang iman, bisnis, dan kehidupan. Baru setiap Senin dan Kamis.",
     icon: Mic,
-    href: "/podcast-michael",
+    href: "https://business.michaelhuang.id/podcast-michael",
     color: "from-teal-900/50 to-slate-900/50",
     border: "group-hover:border-teal-500/50",
     tag: "Konten",
@@ -111,7 +111,7 @@ export const services = [
     description:
       "Peluang kemitraan bisnis restoran warteg premium dan model bisnis potensial lainnya dengan sistem teruji.",
     icon: HomeIcon,
-    href: "/franchise-michael",
+    href: "https://business.michaelhuang.id/franchise-michael",
     color: "from-emerald-900/50 to-slate-900/50",
     border: "group-hover:border-emerald-500/50",
     tag: "Kemitraan",
@@ -121,7 +121,7 @@ export const services = [
     description:
       "Klinik Kecantikan & Estetika premium — Coming Soon 2027. Perawatan kulit dan estetika modern berstandar tinggi.",
     icon: Sparkles,
-    href: "/mh-clinic",
+    href: "https://business.michaelhuang.id/mh-clinic",
     color: "from-pink-900/50 to-slate-900/50",
     border: "group-hover:border-pink-500/50",
     tag: "Kecantikan",
@@ -131,7 +131,7 @@ export const services = [
     description:
       "Pengembangan website profesional, aplikasi web kustom, e-commerce, dan solusi digital bersama Partner Alexander.",
     icon: Code2,
-    href: "/software-house-michael",
+    href: "https://business.michaelhuang.id/software-house-michael",
     color: "from-cyan-900/50 to-slate-900/50",
     border: "group-hover:border-cyan-500/50",
     tag: "Teknologi",
@@ -141,7 +141,7 @@ export const services = [
     description:
       "Jasa home service pembuatan & custom jas pria di Jakarta. Tailor datang langsung ke rumah atau kantor Anda untuk ukur badan hingga fitting.",
     icon: Scissors,
-    href: "https://tailor.michaelhuang.id",
+    href: "https://business.michaelhuang.id/tailor-michael",
     color: "from-amber-900/50 to-slate-900/50",
     border: "group-hover:border-amber-500/50",
     tag: "Fashion",

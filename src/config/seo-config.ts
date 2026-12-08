@@ -8,7 +8,7 @@ export const seoConfig = {
   siteName: "Notaris, PPAT, Law Firm & Consulting di Jakarta | Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.michaelhuang.id",
   description:
-    "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. - Notaris, PPAT & Law Firm di Jakarta Barat. Layanan hukum korporat, pendirian PT/PMA, transaksi properti, franchise warteg & kost premium.",
+    "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. — Kantor Notaris Jakarta Barat, PPAT resmi, Law Firm & Konsultan Pajak Tingkat C. Layanan akta autentik, pendirian PT/CV/PMA, AJB & balik nama properti, litigasi korporat, dan kepatuhan pajak.",
 
   // Social Media
   social: {
@@ -43,44 +43,26 @@ export const seoConfig = {
     ],
   },
 
-  // Keywords & Topics (for your content strategy)
+  // Keywords & Topics (100% focused on Legal, Notary, PPAT & Tax authority)
   primaryKeywords: [
-    "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
-    "Glory Ministry Church",
-    "Legal Consultant Jakarta",
     "Notaris Jakarta Barat",
-    "PPAT Jakarta",
-    "Pengacara Jakarta",
-    "Law Firm Jakarta",
-    "Law Consulting Jakarta",
-    "Franchise Warteg",
-    "Peluang Bisnis Franchise",
-    "Kemitraan Warteg Gemini",
-    "Warteg Gemini",
-    "Kos Gemini",
-    "Kos Jakarta",
-    "Kos Jakarta Barat",
-    "Kos Terbaik Jakarta Barat",
-    "Kos Taman Palem",
-    "Warteg Taman Palem",
-    "Warteg Enak Jakarta",
+    "Notaris Jakarta",
     "Jasa Notaris Jakarta Barat",
-    "Notaris Online Terdekat",
+    "Kantor Notaris Jakarta Barat",
     "PPAT Jakarta Barat",
+    "PPAT Jakarta",
     "Balik Nama Sertifikat",
     "Akta Jual Beli Tanah",
-    "Christian Ministry",
-    "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D. Podcast",
-    "MH Aesthetic Clinic",
-    "MH Clinic",
-    "Klinik Kecantikan Jakarta Barat",
-    "Klinik Estetika Jakarta Barat",
-    "Michael Anthony & Co Tax Consultant",
+    "Pendirian PT Jakarta Barat",
+    "Law Firm Jakarta",
+    "Michael Antonius & Co Law Firm",
+    "Pengacara Jakarta",
     "Konsultan Pajak Jakarta Barat",
     "Konsultan Pajak Tingkat C",
-    "Software House Jakarta",
-    "Web Agency Jakarta",
-    "Jasa Pembuatan Website Jakarta"
+    "Michael Anthony & Co Tax Consultant",
+    "Legal Consultant Jakarta",
+    "Law Consulting Jakarta",
+    "Dr. Michael, S.H., S.T., M.Kn., M.Th., Ph.D.",
   ] as const,
 
   // Verification codes

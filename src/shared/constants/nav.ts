@@ -1,3 +1,5 @@
+const BUSINESS_URL = "https://business.michaelhuang.id";
+
 export const legalNavItems = [
   { name: "Law Firm", footerName: "Law Firm Jakarta", path: "/law-firm-michael" },
   { name: "Konsultan Pajak", footerName: "Konsultan Pajak (Tax)", path: "/tax-consultant-michael" },
@@ -9,15 +11,15 @@ export const legalNavItems = [
 
 export const navItems = [
   { name: "Hub", path: "/" },
-  { name: "Kost", path: "/kost-gemini-koolkost" },
-  { name: "Warteg", path: "/warteg-gemini" },
-  { name: "Franchise", path: "/franchise-michael" },
-  { name: "Gereja", path: "/glory-ministry-church" },
-  { name: "Musik", path: "/musik-production-michael" },
-  { name: "Podcast", path: "/podcast-michael" },
-  { name: "MH Aesthetic", path: "/mh-clinic" },
-  { name: "Web Agency", path: "/software-house-michael" },
-  { name: "Tailor", path: "https://tailor.michaelhuang.id" },
+  { name: "Kost", path: `${BUSINESS_URL}/kost-gemini-koolkost` },
+  { name: "Warteg", path: `${BUSINESS_URL}/warteg-gemini` },
+  { name: "Franchise", path: `${BUSINESS_URL}/franchise-michael` },
+  { name: "Gereja", path: `${BUSINESS_URL}/glory-ministry-church` },
+  { name: "Musik", path: `${BUSINESS_URL}/musik-production-michael` },
+  { name: "Podcast", path: `${BUSINESS_URL}/podcast-michael` },
+  { name: "MH Aesthetic", path: `${BUSINESS_URL}/mh-clinic` },
+  { name: "Web Agency", path: `${BUSINESS_URL}/software-house-michael` },
+  { name: "Tailor", path: `${BUSINESS_URL}/tailor-michael` },
 ];
 
 export const mainNavItems = navItems.slice(1);
