@@ -1,5 +1,7 @@
 import type { Article } from "@/shared/components/article-cards";
 import type { ArticleDetail } from "@/shared/types/article";
+import { article as article16 } from "./articles/law-firm/klausul-pengakhiran-kontrak-bisnis";
+import { article as article17 } from "./articles/law-firm/sengketa-pemegang-saham-langkah-awal";
 
 export const lawFirmArticles: Article[] = [
   {
@@ -137,6 +139,8 @@ export const lawFirmArticles: Article[] = [
     category: "Panduan Hukum",
     slug: "mengumpulkan-bukti-sengketa-bisnis",
   },
+  article16,
+  article17,
 ];
 
 export const lawFirmArticleDetails: Record<string, ArticleDetail> = {
@@ -972,4 +976,6 @@ export const lawFirmArticleDetails: Record<string, ArticleDetail> = {
     ],
     tags: ["Bukti Hukum", "Sengketa Bisnis", "Dokumen", "Litigasi"],
   },
+  [article16.slug]: article16,
+  [article17.slug]: article17,
 };

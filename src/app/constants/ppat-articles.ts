@@ -1,5 +1,7 @@
 import type { Article } from "@/shared/components/article-cards";
 import type { ArticleDetail } from "@/shared/types/article";
+import { article as article16 } from "./articles/ppat/perbedaan-pengecekan-sertipikat-skpt";
+import { article as article17 } from "./articles/ppat/sertipikat-elektronik-transaksi-tanah";
 
 export const ppatArticles: Article[] = [
   {
@@ -137,6 +139,8 @@ export const ppatArticles: Article[] = [
     category: "Edukasi",
     slug: "perbedaan-shm-hgb-hgu",
   },
+  article16,
+  article17,
 ];
 
 export const ppatArticleDetails: Record<string, ArticleDetail> = {
@@ -897,4 +901,6 @@ export const ppatArticleDetails: Record<string, ArticleDetail> = {
     ],
     tags: ["SHM", "HGB", "HGU", "Hak atas Tanah"],
   },
+  [article16.slug]: article16,
+  [article17.slug]: article17,
 };

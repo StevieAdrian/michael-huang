@@ -1,5 +1,7 @@
 import type { Article } from "@/shared/components/article-cards";
 import type { ArticleDetail } from "@/shared/types/article";
+import { article as article16 } from "./articles/law-consulting/legal-checkup-bisnis-tahunan";
+import { article as article17 } from "./articles/law-consulting/kebijakan-privasi-website-bisnis";
 
 export const lawConsultingArticles: Article[] = [
   {
@@ -137,6 +139,8 @@ export const lawConsultingArticles: Article[] = [
     category: "Kepatuhan",
     slug: "kebijakan-privasi-layanan-digital",
   },
+  article16,
+  article17,
 ];
 
 export const lawConsultingArticleDetails: Record<string, ArticleDetail> = {
@@ -885,4 +889,6 @@ export const lawConsultingArticleDetails: Record<string, ArticleDetail> = {
     ],
     tags: ["Privasi", "Data Pribadi", "Layanan Digital", "Kepatuhan"],
   },
+  [article16.slug]: article16,
+  [article17.slug]: article17,
 };

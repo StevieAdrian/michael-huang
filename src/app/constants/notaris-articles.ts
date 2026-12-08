@@ -1,5 +1,7 @@
 import type { Article } from "@/shared/components/article-cards";
 import type { ArticleDetail } from "@/shared/types/article";
+import { article as article16 } from "./articles/notaris/perubahan-anggaran-dasar-pt";
+import { article as article17 } from "./articles/notaris/persiapan-rups-pt";
 
 export const notarisArticles: Article[] = [
   {
@@ -137,6 +139,8 @@ export const notarisArticles: Article[] = [
     category: "Bisnis",
     slug: "peran-notaris-pendirian-koperasi",
   },
+  article16,
+  article17,
 ];
 
 export const notarisArticleDetails: Record<string, ArticleDetail> = {
@@ -1016,4 +1020,6 @@ export const notarisArticleDetails: Record<string, ArticleDetail> = {
     ],
     tags: ["Koperasi", "Badan Hukum", "Notaris", "Pendirian Usaha"],
   },
+  [article16.slug]: article16,
+  [article17.slug]: article17,
 };
