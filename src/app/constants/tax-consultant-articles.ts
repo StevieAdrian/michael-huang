@@ -29,6 +29,24 @@ export const taxConsultantArticles: Article[] = [
     category: "Pemeriksaan Pajak",
     slug: "cara-menghadapi-sp2dk-kantor-pajak",
   },
+  {
+    id: "4",
+    title: "Persiapan SPT Tahunan Badan: Dokumen yang Perlu Dirapikan Sejak Awal",
+    excerpt:
+      "Pelaporan SPT Tahunan Badan akan lebih tertib jika laporan keuangan, bukti pendukung, dan data perpajakan disiapkan secara berkala.",
+    date: "9 Desember 2026",
+    category: "SPT Tahunan",
+    slug: "persiapan-dokumen-spt-tahunan-badan",
+  },
+  {
+    id: "5",
+    title: "Rekonsiliasi Fiskal: Mengapa Penting Sebelum Menyampaikan SPT Tahunan Badan?",
+    excerpt:
+      "Laba komersial dan penghitungan pajak tidak selalu sama. Rekonsiliasi fiskal membantu perusahaan menyusun dasar penghitungan PPh secara lebih terukur.",
+    date: "9 Desember 2026",
+    category: "Kepatuhan Pajak",
+    slug: "rekonsiliasi-fiskal-sebelum-spt-tahunan-badan",
+  },
 ];
 
 export const taxConsultantArticleDetails: Record<string, ArticleDetail> = {
@@ -208,6 +226,115 @@ export const taxConsultantArticleDetails: Record<string, ArticleDetail> = {
       {
         type: "paragraph",
         text: "Tim Michael, Anthony & Co. Tax Consultant siap mendampingi perusahaan Anda dalam menganalisis SP2DK, menyusun tanggapan tertulis, hingga mewakili diskusi klarifikasi dengan KPP secara profesional dan sesuai ketentuan hukum perpajakan.",
+      },
+    ],
+  },
+  "persiapan-dokumen-spt-tahunan-badan": {
+    slug: "persiapan-dokumen-spt-tahunan-badan",
+    category: "SPT Tahunan",
+    readTime: "6 menit baca",
+    date: "9 Desember 2026",
+    title: "Persiapan SPT Tahunan Badan: Dokumen yang Perlu Dirapikan Sejak Awal",
+    subtitle:
+      "Persiapan yang dilakukan sepanjang tahun membantu perusahaan menyusun SPT Tahunan berdasarkan data yang lebih lengkap dan mudah ditelusuri.",
+    author: {
+      name: "Anthony Sutanto, S.E., Ak., M.Ak., CA.",
+      role: "Partner — Michael, Anthony & Co. Tax Consultant (Izin Praktik Tingkat C)",
+    },
+    tags: [
+      "SPT Tahunan Badan",
+      "Laporan Keuangan",
+      "Coretax DJP",
+      "Konsultan Pajak Jakarta",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Pelaporan SPT Tahunan Badan bukan pekerjaan yang idealnya dimulai ketika tenggat sudah dekat. Data transaksi, pembukuan, dan bukti pendukung yang dirapikan secara berkala membuat proses pelaporan lebih terkendali serta membantu manajemen melihat isu lebih awal.",
+      },
+      {
+        type: "heading",
+        text: "Dokumen Dasar yang Perlu Disiapkan",
+      },
+      {
+        type: "list",
+        items: [
+          "Laporan keuangan sesuai pembukuan perusahaan, termasuk neraca dan laporan laba rugi.",
+          "Rekap penghasilan, biaya, aset, utang, serta transaksi yang relevan untuk tahun pajak yang dilaporkan.",
+          "Bukti pemotongan atau pemungutan pajak dan dokumen pembayaran pajak terkait.",
+          "Dokumen pendukung sesuai profil perusahaan, misalnya kontrak, daftar nominatif, atau bukti transaksi tertentu.",
+          "Akses akun dan otorisasi yang diperlukan untuk pelaporan melalui sistem DJP yang berlaku.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Susun Alur Review Sebelum Disampaikan",
+      },
+      {
+        type: "paragraph",
+        text: "Cocokkan angka laporan dengan pembukuan dan data perpajakan sebelum pengisian dimulai. Tentukan penanggung jawab untuk mengumpulkan dokumen, menelaah penghitungan, dan menyetujui pelaporan. Dokumentasi yang rapi juga memudahkan perusahaan menjawab pertanyaan pada masa mendatang.",
+      },
+      {
+        type: "quote",
+        text: "SPT yang tertib berawal dari pembukuan yang konsisten, bukan dari pengisian formulir pada menit terakhir.",
+      },
+      {
+        type: "paragraph",
+        text: "Kebutuhan lampiran dan proses pelaporan dapat berbeda menurut sektor, transaksi, serta ketentuan yang berlaku. Periksa panduan terbaru DJP dan dapatkan pendampingan profesional untuk kondisi perusahaan Anda.",
+      },
+    ],
+  },
+  "rekonsiliasi-fiskal-sebelum-spt-tahunan-badan": {
+    slug: "rekonsiliasi-fiskal-sebelum-spt-tahunan-badan",
+    category: "Kepatuhan Pajak",
+    readTime: "6 menit baca",
+    date: "9 Desember 2026",
+    title: "Rekonsiliasi Fiskal: Mengapa Penting Sebelum Menyampaikan SPT Tahunan Badan?",
+    subtitle:
+      "Rekonsiliasi fiskal membantu perusahaan menjelaskan penyesuaian dari laporan laba rugi komersial menuju penghitungan penghasilan kena pajak.",
+    author: {
+      name: "Anthony Sutanto, S.E., Ak., M.Ak., CA.",
+      role: "Partner — Michael, Anthony & Co. Tax Consultant (Izin Praktik Tingkat C)",
+    },
+    tags: [
+      "Rekonsiliasi Fiskal",
+      "SPT Tahunan Badan",
+      "PPh Badan",
+      "Kepatuhan Pajak",
+    ],
+    content: [
+      {
+        type: "paragraph",
+        text: "Laporan keuangan komersial disusun untuk menggambarkan kinerja perusahaan, sedangkan penghitungan pajak mengikuti ketentuan perpajakan. Karena dasar dan perlakuannya dapat berbeda, perusahaan perlu menyusun rekonsiliasi fiskal sebelum menentukan penghasilan kena pajak dalam SPT Tahunan Badan.",
+      },
+      {
+        type: "heading",
+        text: "Apa yang Ditelaah dalam Rekonsiliasi",
+      },
+      {
+        type: "list",
+        items: [
+          "Penghasilan yang memiliki perlakuan perpajakan berbeda dari pencatatan komersial.",
+          "Biaya yang perlu diuji kelengkapan bukti, keterkaitan usaha, dan perlakuan fiskalnya.",
+          "Perbedaan waktu pengakuan antara pembukuan dan ketentuan perpajakan.",
+          "Penyusutan, amortisasi, transaksi pihak berelasi, serta pos lain yang relevan dengan profil perusahaan.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Bangun Kertas Kerja yang Mudah Ditelusuri",
+      },
+      {
+        type: "paragraph",
+        text: "Setiap penyesuaian sebaiknya memiliki penjelasan dan dokumen pendukung. Kertas kerja yang rapi membantu tim memahami asal angka, memudahkan proses review, dan mengurangi risiko data SPT tidak konsisten dengan pembukuan perusahaan.",
+      },
+      {
+        type: "quote",
+        text: "Rekonsiliasi fiskal adalah jembatan antara laporan keuangan perusahaan dan dasar penghitungan pajaknya.",
+      },
+      {
+        type: "paragraph",
+        text: "Perlakuan pajak bergantung pada fakta transaksi dan ketentuan yang berlaku pada tahun pajak bersangkutan. Konsultasikan penyesuaian yang material dengan konsultan pajak sebelum SPT disampaikan.",
       },
     ],
   },
